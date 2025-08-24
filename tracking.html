@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Acompanhar Pedido – Baterias 1</title>
+    <link rel="stylesheet" href="style.css?v=6" />
+    <link rel="stylesheet" href="override.css?v=6" />
+    <!-- Ícone da guia -->
+    <link rel="icon" type="image/png" href="assets/icons/battery.svg" />
+  </head>
+  <body>
+    <!-- Cabeçalho padrão -->
+    <header class="header">
+      <div class="container header-content">
+        <div class="logo">
+          <img src="logo_baterias1.jpeg" alt="Logomarca Baterias 1" />
+        </div>
+        <h2 style="color:#fff; font-size:1rem; margin:0;">Acompanhe seu pedido</h2>
+      </div>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main style="margin-top:80px;">
+      <div class="container">
+        <h3 class="highlight" style="margin-bottom:1rem;">Detalhes do pedido</h3>
+        <!-- Seção de previsão de entrega -->
+        <div class="order-status">
+          <p class="highlight" style="font-weight:600;">Previsão de entrega</p>
+          <p style="font-size:1.8rem; font-weight:700; color:#003d79;">22:20 - 22:30</p>
+        </div>
+        <!-- Linha do tempo das etapas -->
+        <div class="status-timeline" style="margin-top:1rem;">
+          <div class="status-item active">
+            <div class="status-icon" style="background-color:#00B050;"></div>
+            <div class="status-content">
+              <p><strong>Pedido em preparação</strong></p>
+              <small>22 de agosto de 2025, 21:30</small>
+            </div>
+          </div>
+          <div class="status-item">
+            <div class="status-icon" style="background-color:#D0E9D5;"></div>
+            <div class="status-content">
+              <p>Aguardando aprovação</p>
+              <small>22 de agosto de 2025, 21:30</small>
+            </div>
+          </div>
+          <div class="status-item">
+            <div class="status-icon" style="background-color:#D0E9D5;"></div>
+            <div class="status-content">
+              <p>Pedido em rota de entrega</p>
+              <small>Pendente</small>
+            </div>
+          </div>
+          <div class="status-item">
+            <div class="status-icon" style="background-color:#D0E9D5;"></div>
+            <div class="status-content">
+              <p>Pedido concluído</p>
+              <small>Pendente</small>
+            </div>
+          </div>
+        </div>
+        <!-- Resumo do pedido -->
+        <div class="order-info" style="margin-top:1.5rem;">
+          <p><strong>Pedido Nº 000000</strong></p>
+          <p>1x Bateria selecionada</p>
+          <p>Subtotal: R$ 0,00</p>
+          <p>Taxa de entrega: R$ 0,00</p>
+          <p>Total: R$ 0,00</p>
+        </div>
+        <!-- Botão para falar com especialista -->
+        <button class="btn btn-primary" style="margin-top:1.5rem;" onclick="talkToExpert()">Falar com especialista</button>
+      </div>
+    </main>
+
+    <script>
+      function talkToExpert() {
+        // Gera mensagem de resumo do pedido para envio via WhatsApp
+        var msg = encodeURIComponent('Olá, gostaria de falar sobre o pedido Nº 000000.');
+        var phone = '5511970901461';
+        window.open('https://wa.me/' + phone + '?text=' + msg, '_blank');
+      }
+    </script>
+  </body>
+</html>
